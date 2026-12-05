@@ -1,0 +1,12 @@
+[project]
+name = "agent-telegram-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic-ai-slim[anthropic,openai]>=2.78.0",
+    "python-dotenv>=1.2.4",
+    "python-telegram-bot>=22.8",
+    "tortoise-orm>=1.1.9",
+]
