@@ -11,3 +11,8 @@ wheels/
 
 data/
 .env
+
+# Node.js / WebUI
+node_modules/
+web/dist/
+.vite/

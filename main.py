@@ -1,5 +1,6 @@
-from src.sql import database
-from src.bot import tgbot
+import uvicorn
 
-with database.db_context:
-    tgbot.run()
+from src.web import app
+
+if __name__ == "__main__":
+    uvicorn.run(app, host="127.0.0.1", port=8000, log_config=None, access_log=False)
